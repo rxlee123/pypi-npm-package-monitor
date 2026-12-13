@@ -1,7 +1,7 @@
 {
   "actorSpecification": 1,
   "name": "pypi-npm-package-monitor",
-  "title": "PyPI & npm Package Health, Releases & Download Intelligence Monitor",
+  "title": "PyPI & npm Package Health, Releases & Downloads Monitor",
   "version": "1.0",
   "dockerfile": "../Dockerfile",
   "input": "./input_schema.json",
