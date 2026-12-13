@@ -1,4 +1,4 @@
-# PyPI & npm Package Health, Releases & Download Intelligence Monitor
+# PyPI & npm Package Health, Releases & Downloads Monitor
 
 Compare Python and JavaScript packages in one Apify dataset. Schedule recurring runs and compare snapshots by `ecosystem` and `packageName` to spot releases, stale projects and changes in download activity. This Actor reads public JSON APIs without downloading or executing package code. No registry credentials are required.
 
