@@ -1,0 +1,12 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "pricingPerEvent": {
+    "actorChargeEvents": {
+      "package-analyzed": {
+        "eventTitle": "Package analyzed",
+        "eventDescription": "One unique package with registry metadata. Download data is best effort.",
+        "eventPriceUsd": 0.003
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Monitor packages",
+  "type": "object",
+  "schemaVersion": 1,
+  "required": [
+    "packages"
+  ],
+  "properties": {
+    "packages": {
+      "type": "array",
+      "title": "Packages",
+      "editor": "stringList",
+      "description": "Enter pypi:name, npm:name, npm:@scope/name or a plain name.",
+      "prefill": [
+        "pypi:fastapi",
+        "pypi:mcp",
+        "npm:zod",
+        "npm:@modelcontextprotocol/sdk"
+      ]
+    },
+    "defaultEcosystem": {
+      "type": "string",
+      "title": "Default ecosystem",
+      "description": "Registry for unprefixed packages.",
+      "enum": [
+        "pypi",
+        "npm"
+      ],
+      "default": "pypi"
+    },
+    "includeDownloads": {
+      "type": "boolean",
+      "title": "Include downloads",
+      "description": "Request weekly and monthly counts.",
+      "default": true
+    },
+    "includeRecentReleases": {
+      "type": "integer",
+      "title": "Recent releases",
+      "description": "Number of dated releases per package.",
+      "minimum": 0,
+      "maximum": 20,
+      "default": 5
+    },
+    "maxResults": {
+      "type": "integer",
+      "title": "Maximum results",
+      "description": "Limit unique output records.",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 50
+    }
+  }
+}

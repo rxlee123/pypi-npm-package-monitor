@@ -1,0 +1,100 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Package health",
+      "transformation": {
+        "fields": [
+          "ecosystem",
+          "packageName",
+          "latestVersion",
+          "latestReleaseDate",
+          "daysSinceLastRelease",
+          "totalReleases",
+          "recentReleases",
+          "license",
+          "summary",
+          "homepageUrl",
+          "repositoryUrl",
+          "maintainersCount",
+          "requiresPythonOrEngines",
+          "dependenciesCount",
+          "downloadsLastWeek",
+          "downloadsLastMonth",
+          "downloadStatsAvailable",
+          "healthScore",
+          "registryUrl",
+          "fetchedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "ecosystem": {
+            "label": "ecosystem"
+          },
+          "packageName": {
+            "label": "packageName"
+          },
+          "latestVersion": {
+            "label": "latestVersion"
+          },
+          "latestReleaseDate": {
+            "label": "latestReleaseDate"
+          },
+          "daysSinceLastRelease": {
+            "label": "daysSinceLastRelease"
+          },
+          "totalReleases": {
+            "label": "totalReleases"
+          },
+          "recentReleases": {
+            "label": "recentReleases"
+          },
+          "license": {
+            "label": "license"
+          },
+          "summary": {
+            "label": "summary"
+          },
+          "homepageUrl": {
+            "label": "homepageUrl",
+            "format": "link"
+          },
+          "repositoryUrl": {
+            "label": "repositoryUrl",
+            "format": "link"
+          },
+          "maintainersCount": {
+            "label": "maintainersCount"
+          },
+          "requiresPythonOrEngines": {
+            "label": "requiresPythonOrEngines"
+          },
+          "dependenciesCount": {
+            "label": "dependenciesCount"
+          },
+          "downloadsLastWeek": {
+            "label": "downloadsLastWeek"
+          },
+          "downloadsLastMonth": {
+            "label": "downloadsLastMonth"
+          },
+          "downloadStatsAvailable": {
+            "label": "downloadStatsAvailable"
+          },
+          "healthScore": {
+            "label": "healthScore"
+          },
+          "registryUrl": {
+            "label": "registryUrl",
+            "format": "link"
+          },
+          "fetchedAt": {
+            "label": "fetchedAt"
+          }
+        }
+      }
+    }
+  }
+}
