@@ -37,5 +37,4 @@ The proposed pay-per-event configuration is $0.003 per `package-analyzed` row in
 
 Use Python 3.12, run `pip install -r requirements.txt pytest` and `python -m pytest -q`. For a live run put the input JSON in `storage/key_value_stores/default/INPUT.json` and run `python main.py`. Inspect `storage/datasets/default/`. MIT licensed.
 
-
-Project site: https://rxlee123.github.io/
+[RannyX on Apify](https://apify.com/rannyx) · [Live data monitors](https://rxlee123.github.io/#apify) · [7-in-1 Developer Suite ($49)](https://rxlee3.gumroad.com/l/memccg)
