@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Package analyses",
+  "properties": {
+    "packages": {
+      "type": "string",
+      "title": "Analyzed packages",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
